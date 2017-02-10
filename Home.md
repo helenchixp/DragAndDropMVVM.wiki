@@ -8,5 +8,5 @@ http://kiwigis.blogspot.jp/2010/06/cloning-path-geometry-in-silverlight.html
 
 the sample pictures from Yuri On Ice .
 (http://yurionice.com/) 
-It is nice animation! I'm fan of it.
+It is nice animation! I'm his fan.
 Thanks
