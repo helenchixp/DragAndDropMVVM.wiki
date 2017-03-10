@@ -8,5 +8,9 @@ http://kiwigis.blogspot.jp/2010/06/cloning-path-geometry-in-silverlight.html
 
 the sample pictures from Yuri On Ice .
 (http://yurionice.com/) 
-It is nice animation! I'm his fan.
+and Mr.Osomatus (おそ松さん)
+(http://osomatsusan.com/)
+
+It is Japanese Culture! Like this! 
+
 Thanks
